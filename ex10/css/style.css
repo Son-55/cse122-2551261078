@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F1F5F9;
+    margin: 24px;
+}
+
+.the-form {
+    width: 660px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    font-size: 22px;
+    margin: 0 0 6px;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+form {
+    padding: 22px 26px 26px;
+}
+
+.dong2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.otrung {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.dong-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 6px 0 20px;
+}
+
+.dong-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+}
+
+.dong-checkbox label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
+.dong-nut {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.nut-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}

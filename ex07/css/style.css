@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F5F5;
+    margin: 20px;
+}
+
+.khung-km {
+    width: 860px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.khung-km header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 14px;
+    text-align: center;
+}
+
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+}
+
+.bocuc-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    padding: 16px 20px 24px;
+}
+
+.vach-ngang {
+    background-color: #E5E5E5;
+    align-self: stretch;
+}
+
+.cot-trai-chet {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.cot-phai {
+    grid-column: 3;
+    grid-row: 1;
+    padding-left: 20px;
+}
+
+.cach-thuc {
+    grid-column: 1;
+    grid-row: 2;
+    padding-right: 20px;
+}
+
+.anh-sp {
+    float: right;
+    margin: 0 0 10px 14px;
+    max-width: 170px;
+}
+
+.nhan-muc {
+    color: #C8102E;
+    font-size: 15px;
+    margin: 12px 0 6px;
+}
+
+.o-vuong {
+    margin-right: 4px;
+}
+
+.cot ul {
+    list-style-type: disc;
+    margin: 0 0 10px;
+    padding-left: 24px;
+    line-height: 1.6;
+}

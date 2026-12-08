@@ -1,0 +1,113 @@
+body {
+    font-family: "Times New Roman", Georgia, serif;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    background-color: #F4F6F9;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 0;
+}
+
+.khung-bai {
+    width: 760px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    padding: 26px 30px 30px;
+    box-sizing: border-box;
+}
+
+.to-lich {
+    border: 1px solid #D5D9DF;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 18px 0 14px;
+}
+
+.to-lich .nam {
+    color: #C62828;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.to-lich .thang {
+    color: #1565C0;
+    font-size: 20px;
+    margin-top: 4px;
+}
+
+.to-lich .ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    font-family: Georgia, "Times New Roman", serif;
+    font-variant-numeric: oldstyle-nums;
+}
+
+.to-lich .thu {
+    color: #1565C0;
+    font-size: 20px;
+    margin-top: 2px;
+}
+
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    font-weight: bold;
+    margin: 16px 0;
+}
+
+#form-lich {
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    padding: 14px 18px;
+}
+
+.otrung {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+#form-lich label {
+    font-size: 15px;
+}
+
+#form-lich input {
+    width: 70px;
+    padding: 8px 6px;
+    font-size: 15px;
+    text-align: center;
+    border: 1px solid #B0BEC5;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+}
+
+#form-lich input::-webkit-inner-spin-button,
+#form-lich input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#form-lich button {
+    background-color: #607D8B;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    cursor: pointer;
+}

@@ -1,0 +1,31 @@
+body
+{
+    background-color: #F0F0F0;
+    font-family: "Times New Roman", Georgia, serif;
+    text-align: center;
+}
+
+.khung-dong-ho
+{
+    display: inline-block;
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 50px;
+}
+
+.so { width: 40px; }                
+ 
+.haicham 
+{
+    width: 12px;
+    animation: nhipnhanh 1s steps(1) infinite;
+}   
+
+@keyframes nhipnhanh
+{
+    50% { opacity: 0; }
+}
+
+.loi-chao { color: #C62828; font-style: italic; font-size: 17px; }
+

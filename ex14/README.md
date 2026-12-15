@@ -40,16 +40,16 @@ ex14/
 
 Ví dụ dữ liệu và hàm render thẻ động trong `js/script.js`:
 ```js
-const kyQuan = [
+const wonders = [
     {
-        ten: "Vịnh Hạ Long",
-        anh: "images/1-vinh-ha-long.jpg",
-        moTa: "Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh."
+        name: "Vịnh Hạ Long",
+        image: "images/1-vinh-ha-long.jpg",
+        description: "Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh."
     }
     // ...
 ];
 
-veDanhSach();
+renderWonders();
 ```
 
 ## Screenshots

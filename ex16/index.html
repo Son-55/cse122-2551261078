@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách việc cần làm (To-do List)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="page-wrapper">
+        <article class="todo-app" aria-label="Ứng dụng quản lý danh sách việc cần làm">
+            <header class="todo-header">
+                <h1>Danh sách việc cần làm</h1>
+                <p class="todo-subtitle">Thêm việc mới, đánh dấu hoàn thành hoặc xóa -tất cả bằng JavaScript. </p>
+            </header>
+
+            <section class="todo-controls" aria-label="Thêm công việc mới">
+                <form class="todo-form" id="todo-form" novalidate>
+                    <input
+                        type="text"
+                        id="todo-input"
+                        class="todo-input"
+                        placeholder="Nhập công việc cần làm..."
+                        aria-label="Nhập tên công việc mới"
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="add-btn" aria-label="Thêm công việc">Thêm</button>
+                </form>
+                <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+
+                <div class="todo-filters" role="group" aria-label="Lọc công việc theo trạng thái">
+                    <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Tất cả</button>
+                    <button type="button" class="filter-btn" data-filter="active" aria-pressed="false">Chưa xong</button>
+                    <button type="button" class="filter-btn" data-filter="done" aria-pressed="false">Đã xong</button>
+                </div>
+            </section>
+
+            <section class="todo-list-section" aria-label="Danh sách công việc">
+                <ul class="todo-list" id="todo-list" aria-live="polite"></ul>
+                <p class="empty-state" id="empty-state" hidden>Chưa có công việc nào trong mục này.</p>
+            </section>
+
+            <footer class="todo-footer">
+                <p class="todo-count" id="todo-count" aria-live="polite">Còn 0 việc chưa hoàn thành</p>
+                <span class="copyright" id="copyright"></span>
+            </footer>
+        </article>
+    </main>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

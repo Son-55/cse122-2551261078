@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản (Form Validation)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="page-wrapper">
+        <section class="register-section" aria-label="Biểu mẫu đăng ký tài khoản">
+            <form class="register-card" id="register-form" novalidate>
+                <header class="card-header">
+                    <h1>Đăng ký tài khoản</h1>
+                    <p class="card-subtitle">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+                </header>
+
+                <div class="form-group">
+                    <label for="full-name">Họ và tên</label>
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="fullName"
+                        placeholder="Ví dụ: Nguyễn Văn An"
+                        autocomplete="name"
+                        aria-describedby="full-name-msg"
+                    >
+                    <div class="field-message" id="full-name-msg" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Ví dụ: an.nv@tlu.edu.vn"
+                        autocomplete="email"
+                        aria-describedby="email-msg"
+                    >
+                    <div class="field-message" id="email-msg" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mật khẩu</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Tối thiểu 6 ký tự"
+                        autocomplete="new-password"
+                        aria-describedby="password-msg"
+                    >
+                    <div class="field-message" id="password-msg" aria-live="polite"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Xác nhận mật khẩu</label>
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirmPassword"
+                        placeholder="Nhập lại mật khẩu"
+                        autocomplete="new-password"
+                        aria-describedby="confirm-password-msg"
+                    >
+                    <div class="field-message" id="confirm-password-msg" aria-live="polite"></div>
+                </div>
+
+                <button type="submit" class="submit-btn">Đăng ký</button>
+                <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p id="copyright"></p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

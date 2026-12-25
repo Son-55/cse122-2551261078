@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống bài tập Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="portal-grid">
+        <header class="portal-banner">
+            <img
+                src="images/LogoTT.gif"
+                alt="Logo"
+                class="banner-logo"
+                width="80"
+                height="80"
+            >
+            <h1>Hệ thống bài tập Lập trình Web</h1>
+        </header>
+
+        <nav class="side-menu" aria-label="Danh mục chính">
+            <a href="#html" class="menu-link is-active" data-topic="html" aria-current="page">Ngôn ngữ HTML</a>
+            <a href="#javascript" class="menu-link" data-topic="javascript">Ngôn ngữ JavaScript</a>
+            <a href="#objects" class="menu-link" data-topic="objects">Các đối tượng trong JavaScript</a>
+            <a href="#css" class="menu-link" data-topic="css">CSS và bố cục hiện đại</a>
+        </nav>
+
+        <main class="main-content">
+            <h2 id="section-title">Bài tập HTML cơ bản</h2>
+
+            <ul class="yellow-bar" aria-label="Bài tập con">
+                <li><button type="button" class="sub-link is-active" data-tool="reverse" aria-pressed="true">Đảo chuỗi</button></li>
+                <li><button type="button" class="sub-link" data-tool="analyze" aria-pressed="false">Phân tích chuỗi</button></li>
+                <li><button type="button" class="sub-link" data-tool="replace" aria-pressed="false">Tìm và thay thế</button></li>
+            </ul>
+
+            <section class="content-panel" id="content-panel" aria-live="polite">
+                <p class="panel-intro" id="panel-intro">Thiết kế trang web có nội dung như sau:</p>
+                <div class="panel-demo" id="panel-demo">
+                    <p>Trung Tâm Tin học – ĐH KHTN</p>
+                    <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+                </div>
+            </section>
+        </main>
+
+        <aside class="ad-sidebar" aria-label="Quảng cáo">
+            <img
+                src="images/Qcao01.gif"
+                alt="Quảng cáo 1"
+                width="160"
+                height="260"
+                loading="lazy"
+            >
+            <img
+                src="images/Qcao02.gif"
+                alt="Quảng cáo 2"
+                width="160"
+                height="260"
+                loading="lazy"
+            >
+        </aside>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

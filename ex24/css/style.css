@@ -1,0 +1,219 @@
+:root {
+    --page-bg: #f4f7fb;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+    --indigo: #4f46e5;
+    --indigo-dark: #4338ca;
+    --tag-bg: #eef2ff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --btn-bg: #f1f5f9;
+    --btn-hover: #e2e8f0;
+    --card-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    --hot-shadow: 0 18px 40px rgba(79, 70, 229, 0.22);
+    --focus-ring: #6366f1;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --card-bg: #1e293b;
+        --card-border: #334155;
+        --tag-bg: #312e81;
+        --indigo-dark: #c7d2fe;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --btn-bg: #334155;
+        --btn-hover: #475569;
+        --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--page-bg);
+    color: var(--text-main);
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pricing-wrapper {
+    width: 100%;
+    max-width: 980px;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.pricing-header h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.pricing-subtitle {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.plan {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    padding: 26px 22px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+}
+
+.plan.hot {
+    border: 2px solid var(--indigo);
+    transform: translateY(-10px);
+    box-shadow: var(--hot-shadow);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+.tag {
+    display: inline-block;
+    background-color: var(--tag-bg);
+    color: var(--indigo-dark);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 12px;
+}
+
+.plan h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.price {
+    color: var(--text-main);
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.price span {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0 24px;
+    flex: 1;
+    width: 100%;
+}
+
+.features li {
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--text-muted);
+}
+
+.plan-btn {
+    width: 100%;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--btn-bg);
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.plan-btn:hover {
+    background-color: var(--btn-hover);
+}
+
+.plan-btn:active {
+    transform: scale(0.98);
+}
+
+.plan-btn:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+.plan.hot .plan-btn {
+    background-color: var(--indigo);
+    color: #ffffff;
+}
+
+.plan.hot .plan-btn:hover {
+    background-color: #4338ca;
+}
+
+.page-footer {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.page-footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    .pricing-header {
+        margin-bottom: 24px;
+    }
+
+    .pricing-header h1 {
+        font-size: 24px;
+    }
+
+    .plans {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .plan.hot,
+    .plan.hot:hover,
+    .plan:hover {
+        transform: none;
+    }
+}

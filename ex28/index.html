@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Khám phá Vịnh Hạ Long, Hang Sơn Đoòng và Thác Bản Giốc trong hành trình du lịch Việt Nam.">
+    <title>Khám phá điểm đến | Hành trình Việt Nam</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1">
+    <main class="container py-7">
+        <section class="travel-card mx-auto" aria-labelledby="page-title">
+            <h1 class="text-center fg-primary fw-bold mb-7" id="page-title">Khám phá điểm đến</h1>
+
+            <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" aria-label="Trình chiếu điểm đến Việt Nam">
+                <div class="carousel-inner">
+                    <div class="carousel-item active position-relative">
+                        <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long với núi đá vôi và làn nước xanh" width="800" height="360" fetchpriority="high">
+                        <div class="slide-caption position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                            <h2 class="h5">Vịnh Hạ Long</h2><p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Cảnh quan bên trong Hang Sơn Đoòng" width="800" height="360" loading="lazy">
+                        <div class="slide-caption position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                            <h2 class="h5">Hang Sơn Đoòng</h2><p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Dòng thác Bản Giốc giữa núi rừng biên cương" width="800" height="360" loading="lazy">
+                        <div class="slide-caption position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                            <h2 class="h5">Thác Bản Giốc</h2><p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-overlay-controls" aria-label="Điều khiển trình chiếu">
+                    <button class="btn-icon btn-subtle theme-secondary carousel-control" type="button" data-bs-target="#trinh" data-bs-slide="prev" aria-label="Trước"><span class="carousel-icon-prev" aria-hidden="true"></span><span class="visually-hidden">Trước</span></button>
+                    <div class="carousel-indicators" aria-label="Chọn ảnh">
+                        <button type="button" class="active" data-bs-target="#trinh" data-bs-slide-to="0" aria-label="Ảnh 1" aria-current="true"></button>
+                        <button type="button" data-bs-target="#trinh" data-bs-slide-to="1" aria-label="Ảnh 2"></button>
+                        <button type="button" data-bs-target="#trinh" data-bs-slide-to="2" aria-label="Ảnh 3"></button>
+                    </div>
+                    <button class="btn-icon btn-subtle theme-secondary carousel-control" type="button" data-bs-target="#trinh" data-bs-slide="next" aria-label="Tiếp"><span class="carousel-icon-next" aria-hidden="true"></span><span class="visually-hidden">Tiếp</span></button>
+                </div>
+            </div>
+
+            <nav class="d-flex justify-content-center mt-9" aria-label="Thông tin hành trình">
+                <ul class="nav nav-pills" role="tablist">
+                    <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-intro" type="button" role="tab" data-bs-toggle="tab" data-bs-target="#t1" aria-controls="t1" aria-selected="true">Giới thiệu</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="tab-itinerary" type="button" role="tab" data-bs-toggle="tab" data-bs-target="#t2" aria-controls="t2" aria-selected="false">Lịch trình</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="tab-cost" type="button" role="tab" data-bs-toggle="tab" data-bs-target="#t3" aria-controls="t3" aria-selected="false">Chi phí</button></li>
+                </ul>
+            </nav>
+            <div class="tab-content bg-body border p-7 mt-5 rounded shadow-sm" aria-live="polite">
+                <div class="tab-pane show active" id="t1" role="tabpanel" aria-labelledby="tab-intro" tabindex="0">Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.</div>
+                <div class="tab-pane" id="t2" role="tabpanel" aria-labelledby="tab-itinerary" tabindex="0">Ngày 1: Hà Nội - Hạ Long. Ngày 2: Quảng Bình - Sơn Đoòng. Ngày 3: Cao Bằng - Bản Giốc.</div>
+                <div class="tab-pane" id="t3" role="tabpanel" aria-labelledby="tab-cost" tabindex="0">Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).</div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+        const carousel = document.querySelector("#trinh");
+        const track = carousel?.querySelector(".carousel-inner");
+        const slides = [...(carousel?.querySelectorAll(".carousel-item") ?? [])];
+        const dots = [...(carousel?.querySelectorAll(".carousel-indicators button") ?? [])];
+        const goTo = (index) => {
+            const next = (index + slides.length) % slides.length;
+            track?.scrollTo({ left: slides[next].offsetLeft, behavior: "smooth" });
+            slides.forEach((slide, i) => slide.classList.toggle("active", i === next));
+            dots.forEach((dot, i) => {
+                dot.classList.toggle("active", i === next);
+                if (i === next) dot.setAttribute("aria-current", "true"); else dot.removeAttribute("aria-current");
+            });
+        };
+        carousel?.addEventListener("click", (event) => {
+            const control = event.target.closest("[data-bs-slide], [data-bs-slide-to]");
+            if (!control) return;
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            if (control.hasAttribute("data-bs-slide-to")) goTo(Number(control.dataset.bsSlideTo));
+            else goTo(slides.findIndex((slide) => slide.classList.contains("active")) + (control.dataset.bsSlide === "next" ? 1 : -1));
+        }, true);
+        if (track) {
+            let scrollTimer;
+            track.addEventListener("scroll", () => {
+                clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(() => {
+                    const index = Math.round(track.scrollLeft / track.clientWidth);
+                    slides.forEach((slide, i) => slide.classList.toggle("active", i === index));
+                    dots.forEach((dot, i) => {
+                        dot.classList.toggle("active", i === index);
+                        if (i === index) dot.setAttribute("aria-current", "true"); else dot.removeAttribute("aria-current");
+                    });
+                }, 80);
+            }, { passive: true });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+:root {
+    --results-width: 900px;
+    --surface-border: rgba(30, 64, 100, 0.16);
+}
+
+.results-card { max-width: var(--results-width); border: 1px solid var(--surface-border); border-radius: 0.75rem; }
+.results-card .card-body { min-width: 0; }
+.results-heading { gap: 1rem; }
+.results-heading h1 { color: #252a30; }
+.badge-lg { padding: 0.55rem 0.9rem; font-size: 0.9rem; }
+.table { min-width: 680px; }
+.table th, .table td { white-space: nowrap; }
+.table tbody th { font-weight: 500; }
+.table-responsive:focus-visible { outline: 3px solid #124c91; outline-offset: 3px; }
+.pagination .page-link { min-width: 2.5rem; text-align: center; }
+.pagination .page-item:first-child .page-link, .pagination .page-item:last-child .page-link { min-width: auto; }
+.pagination .page-item.disabled .page-link { cursor: not-allowed; }
+
+@media (max-width: 575.98px) {
+    .results-card .card-body { padding: 1rem !important; }
+    .results-heading { align-items: flex-start !important; flex-direction: column; gap: 0.75rem; }
+    .results-heading h1 { font-size: 1.3rem; }
+}

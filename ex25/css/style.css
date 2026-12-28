@@ -1,0 +1,29 @@
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card-text {
+  flex-grow: 1;
+}
+
+.page-shell {
+  max-width: 1100px;
+  margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid #cbd3dc;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 1023.98px) {
+  .drawer .navbar-nav {
+    gap: 0.25rem;
+  }
+}

@@ -1,0 +1,49 @@
+.sidebar {
+    width: 230px;
+    flex: 0 0 230px;
+    min-height: 100vh;
+}
+
+.sidebar .nav-link {
+    border-radius: 0.4rem;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link:focus-visible {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.sidebar .nav-link.active:hover,
+.sidebar .nav-link.active:focus-visible {
+    background: #087cf0;
+}
+
+.progress {
+    --bs-progress-height: 6px;
+}
+
+.page-heading { gap: 1rem; }
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+        flex-basis: 100%;
+        min-height: auto;
+    }
+
+    .sidebar .nav.flex-column {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 1rem;
+    }
+
+    .sidebar .nav-link { width: auto; }
+    main.col { width: 100%; flex-basis: 100%; }
+}
+
+@media (max-width: 575.98px) {
+    main.col { padding: 1.25rem; }
+    .page-heading { align-items: flex-start; flex-direction: column; }
+}
